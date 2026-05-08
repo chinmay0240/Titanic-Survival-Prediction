@@ -24,9 +24,6 @@ The dataset used is the classic Titanic dataset (`train.csv`), which contains in
 ## Model Used
 I used **Gradient Boosting Classifier** from scikit-learn to train the model.
 
-## Performance
-The model is evaluated using an 80/20 train-test split and accuracy score.
-
 ## How to Run the Project
 1. Install the required libraries:
 pip install -r requirements.txt
