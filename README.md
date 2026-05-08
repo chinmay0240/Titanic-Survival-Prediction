@@ -1,19 +1,18 @@
 # Titanic Survival Prediction
 ## About the Project
 This is a simple machine learning project where I tried to predict whether a passenger survived the Titanic disaster or not.
-I used basic features like age, gender, ticket class, fare, and family details to train the model and make predictions
+I used basic features like age, gender, ticket class and family details to train the model and make predictions
 
 ## Dataset
 The dataset used is the classic Titanic dataset (`train.csv`), which contains information about passengers such as:
 
-* Passenger class (Pclass)
-* Gender (Sex)
+* Passenger class 
+* Gender
 * Age
-* Number of siblings/spouses (SibSp)
-* Number of parents/children (Parch)
-* Fare paid
-* Port of embarkation (Embarked)
-* 
+* Number of siblings
+* Number of parents/children 
+
+
 ## What I Did
 * Cleaned the data by handling missing values
 * Converted categorical data into numerical form using encoding
